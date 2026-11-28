@@ -1,11 +1,9 @@
-
 import hashlib
 from functools import lru_cache
 
 import pymupdf
 import chromadb
 from sentence_transformers import SentenceTransformer
-
 
 # ==========================================
 # EMBEDDING MODEL
